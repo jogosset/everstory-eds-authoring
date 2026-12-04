@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 136 -136 0 160 160)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#285b59"/>
+      <stop offset="1" stop-color="#123b3b"/>
+    </radialGradient>
+    <radialGradient id="flame" cx="0" cy="0" r="1" gradientTransform="matrix(0 35 -20 0 160 120)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff5bf"/>
+      <stop offset="1" stop-color="#d89f3c"/>
+    </radialGradient>
+  </defs>
+  <circle cx="160" cy="160" r="136" fill="url(#glow)"/>
+  <circle cx="160" cy="160" r="120" stroke="#77a19c" stroke-opacity=".16"/>
+  <ellipse cx="160" cy="210" rx="38" ry="8" fill="#0c3030" fill-opacity=".5"/>
+  <path d="M160 111c-19 20-20 35 0 44 20-9 19-24 0-44Z" fill="url(#flame)"/>
+  <rect x="145" y="146" width="30" height="66" rx="7" fill="#f3f0e5"/>
+  <path d="M151 153h18v48h-18z" fill="#fffdf5" fill-opacity=".62"/>
+  <path d="M160 141v-9" stroke="#483923" stroke-width="3" stroke-linecap="round"/>
+</svg>

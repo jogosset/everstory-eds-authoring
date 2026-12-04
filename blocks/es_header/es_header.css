@@ -1,0 +1,117 @@
+.es_header-container {
+  margin: 0;
+  background: #fff;
+  color: #173d3c;
+}
+
+.es_header-container .es_header-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.es_header {
+  font-size: 0.78rem;
+}
+
+.es_header p {
+  margin: 0;
+}
+
+.es_header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.es_header-notice {
+  padding: 0.55rem 1rem;
+  background: #163f3f;
+  color: #f5f4ec;
+  text-align: center;
+  font-size: 0.7rem;
+}
+
+.es_header-masthead {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.8fr) minmax(16rem, 1.4fr) minmax(16rem, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 74rem;
+  margin: 0 auto;
+  padding: 0.8rem 1rem;
+}
+
+.es_header-brand {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 0.6rem;
+  color: #1b4241;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+}
+
+.es_header-brand picture {
+  display: block;
+  width: 2rem;
+  aspect-ratio: 1;
+  grid-row: span 2;
+}
+
+.es_header-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.es_header-search p {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #d5dfdc;
+  border-radius: 2rem;
+  color: #73817f;
+}
+
+.es_header-brand p + p {
+  color: #687876;
+  font-family: Arial, sans-serif;
+  font-size: 0.62rem;
+}
+
+.es_header-utility {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  color: #304c49;
+  white-space: nowrap;
+}
+
+.es_header-navigation {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.7rem, 2vw, 1.5rem);
+  padding: 0.55rem 1rem;
+  border-top: 1px solid #e1e8e5;
+  color: #244541;
+}
+
+@media (max-width: 760px) {
+  .es_header-masthead {
+    grid-template-columns: 1fr auto;
+  }
+
+  .es_header-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .es_header-utility {
+    gap: 0.5rem;
+    font-size: 0.68rem;
+  }
+
+  .es_header-navigation {
+    justify-content: flex-start;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
