@@ -1,0 +1,96 @@
+main > .section.es-planning-container {
+  margin: 0;
+  padding: 1rem 0;
+  background: #f4f7f6;
+}
+
+.es-planning-container .es-planning-wrapper {
+  max-width: 62rem;
+}
+
+.es-planning {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
+  gap: 0.8rem;
+}
+
+.es-planning-plan,
+.es-planning-location {
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border: 1px solid #d9e3df;
+  border-radius: 0.7rem;
+  background: #fff;
+}
+
+.es-planning h2,
+.es-planning h3 {
+  margin: 0 0 0.75rem;
+  color: #1c3937;
+  font: 500 clamp(1.35rem, 2vw, 1.8rem)/1.2 Georgia, serif;
+}
+
+.es-planning-container > .es-planning-wrapper > h2 {
+  margin: 0 0 0.8rem;
+  color: #1c3937;
+  font: 500 1.8rem/1.2 Georgia, serif;
+}
+
+.es-planning p,
+.es-planning li {
+  color: #526561;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.es-planning p {
+  margin: 0.55rem 0;
+}
+
+.es-planning ul {
+  margin: 0.6rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.es-planning li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.es-planning li::before {
+  position: absolute;
+  left: 0;
+  color: #173f3f;
+  content: '\2713';
+  font-weight: 700;
+}
+
+main .es-planning a {
+  display: inline-flex;
+  margin-top: 0.6rem;
+  padding: 0.65rem 1rem;
+  border-radius: 2rem;
+  background: #173f3f;
+  color: #fff;
+  font-size: 0.72rem;
+  text-decoration: none;
+}
+
+.es-planning-location picture {
+  display: block;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  margin-bottom: 0.75rem;
+}
+
+.es-planning-location img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 620px) {
+  .es-planning {
+    grid-template-columns: 1fr;
+  }
+}

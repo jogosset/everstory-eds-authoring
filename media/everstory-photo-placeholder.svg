@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="180" y1="100" x2="1390" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F5F0"/>
+      <stop offset="1" stop-color="#DED8CC"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="780" y1="420" x2="780" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9C6B9"/>
+      <stop offset="1" stop-color="#AEB8AE"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <circle cx="1195" cy="248" r="118" fill="#E5B581" fill-opacity=".72"/>
+  <path fill="#E7E1D5" d="M0 585c211-106 385-100 598-2 187 86 372 82 566-15 177-89 312-72 436-12v344H0V585Z"/>
+  <path fill="url(#hills)" d="M0 681c238-112 414-112 642-12 193 84 391 87 601-12 142-67 250-72 357-35v278H0V681Z"/>
+  <path fill="#87998D" fill-opacity=".68" d="M0 760c193-72 392-67 591 13 209 83 433 82 653-2 139-53 258-63 356-35v164H0V760Z"/>
+  <rect x="36" y="36" width="1528" height="828" rx="8" stroke="#718CB2" stroke-opacity=".42" stroke-width="2" stroke-dasharray="14 14"/>
+  <g fill="#28333A" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="800" y="450" font-size="24" font-weight="700" letter-spacing="5">IMAGE PLACEHOLDER</text>
+    <text x="800" y="493" font-size="20" letter-spacing="1">Replace with an approved Everstory photo</text>
+  </g>
+</svg>

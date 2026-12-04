@@ -1,0 +1,126 @@
+.everstory-testimonials-container {
+  margin: 0;
+  background: #f5f3ee;
+}
+
+.everstory-testimonials-container .everstory-testimonials-wrapper {
+  max-width: 76rem;
+}
+
+.everstory-testimonials {
+  padding: clamp(3rem, 7vw, 6rem) 2rem;
+}
+
+.everstory-testimonial-slide {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem 2rem;
+  max-width: 66rem;
+  min-height: 18rem;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-top: 3px solid #d87936;
+  background: #fff;
+}
+
+.everstory-testimonial-slide[hidden] {
+  display: none;
+}
+
+.everstory-testimonial-slide.everstory-testimonial-no-image {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.everstory-testimonial-image {
+  grid-row: span 2;
+  align-self: start;
+}
+
+.everstory-testimonial-image picture {
+  display: block;
+  width: 5.5rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #e8e4da url('/media/everstory-photo-placeholder.svg') center / cover no-repeat;
+}
+
+.everstory-testimonial-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.everstory-testimonial-quote {
+  margin: 0;
+  color: #191817;
+  font: clamp(1.2rem, 2.2vw, 1.8rem)/1.5 Georgia, serif;
+}
+
+.everstory-testimonial-quote::before {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #d87936;
+  content: '“';
+  font: 3rem/0.8 Georgia, serif;
+}
+
+.everstory-testimonial-attribution {
+  color: #5b5751;
+  font-size: 0.9rem;
+}
+
+.everstory-testimonial-attribution p {
+  margin: 0.25rem 0 0;
+}
+
+.everstory-testimonial-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.everstory-testimonial-tab {
+  width: 0.8rem;
+  height: 0.8rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c9c1b2;
+  cursor: pointer;
+  transition: background-color 150ms ease-out, transform 150ms ease-out;
+}
+
+.everstory-testimonial-tab[aria-selected='true'] {
+  background: #d87936;
+  transform: scale(1.15);
+}
+
+.everstory-testimonial-tab:focus-visible {
+  outline: 2px solid #191817;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .everstory-testimonials {
+    padding: 3rem 1.25rem;
+  }
+
+  .everstory-testimonial-slide {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .everstory-testimonial-image {
+    grid-row: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .everstory-testimonial-tab {
+    transition: none;
+  }
+}

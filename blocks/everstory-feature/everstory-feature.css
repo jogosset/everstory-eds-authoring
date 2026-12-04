@@ -1,0 +1,123 @@
+.everstory-feature-container {
+  margin: 0;
+  background: #f5f3ee;
+}
+
+.everstory-feature-container .everstory-feature-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.everstory-feature {
+  padding: clamp(3rem, 7vw, 6rem) 2rem;
+}
+
+.everstory-feature-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.8fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.everstory-feature h2 {
+  max-width: 16ch;
+  color: #191817;
+  font: 500 clamp(2rem, 3.8vw, 3.5rem)/1.1 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.everstory-feature-copy p {
+  max-width: 42rem;
+  color: #514d47;
+  line-height: 1.7;
+}
+
+.everstory-feature-aside {
+  min-height: 14rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-left: 3px solid #d87936;
+  background: #fff;
+}
+
+.everstory-feature-aside p {
+  margin: 0.4rem 0;
+  color: #34312d;
+  font: 500 clamp(1.45rem, 2.5vw, 2.2rem)/1.3 Georgia, serif;
+}
+
+.everstory-feature-aside--image {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.everstory-feature-aside--image picture {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0.45rem;
+  background: #e8e4da url('/media/everstory-photo-placeholder.svg') center / cover no-repeat;
+}
+
+.everstory-feature-aside--image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease-out;
+}
+
+.everstory-feature-copy a {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.5rem;
+  padding: 0.9rem 1.25rem;
+  border-radius: 0.6rem;
+  background: #d87936;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease-out, transform 160ms ease-out;
+}
+
+.everstory-feature-copy a:hover,
+.everstory-feature-copy a:focus-visible {
+  background: #bd642b;
+}
+
+.everstory-feature-copy a:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .everstory-feature-aside--image:where(:hover, :focus-within) img {
+    transform: scale(1.035);
+  }
+}
+
+@media (max-width: 700px) {
+  .everstory-feature {
+    padding: 3rem 1.25rem;
+  }
+
+  .everstory-feature-content {
+    grid-template-columns: 1fr;
+  }
+
+  .everstory-feature-aside {
+    min-height: 8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .everstory-feature-aside--image img {
+    transition: none;
+  }
+}

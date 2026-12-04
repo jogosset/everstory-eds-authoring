@@ -1,0 +1,112 @@
+.everstory-cta-container {
+  margin: 0;
+  background: #f5f3ee;
+  color: #191817;
+}
+
+.everstory-cta-container .everstory-cta-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.everstory-cta {
+  padding: clamp(3rem, 6vw, 5rem) 2rem;
+}
+
+.everstory-cta-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.everstory-cta-content.everstory-cta-has-media {
+  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 0.75fr) auto;
+}
+
+.everstory-cta h2 {
+  max-width: 18ch;
+  margin-top: 0;
+  color: inherit;
+  font: 500 clamp(2rem, 3.8vw, 3.4rem)/1.1 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.everstory-cta-copy p {
+  max-width: 44rem;
+  color: #514d47;
+  line-height: 1.65;
+}
+
+.everstory-cta-action {
+  flex: 0 0 auto;
+}
+
+.everstory-cta-media picture {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #e8e4da url('/media/everstory-photo-placeholder.svg') center / cover no-repeat;
+}
+
+.everstory-cta-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease-out;
+}
+
+.everstory-cta a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.9rem 1.25rem;
+  border-radius: 0.6rem;
+  background: #d87936;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease-out, transform 160ms ease-out;
+}
+
+.everstory-cta a:focus-visible {
+  background: #bd642b;
+}
+
+.everstory-cta a:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .everstory-cta-media:hover img {
+    transform: scale(1.03);
+  }
+
+  .everstory-cta a:hover {
+    background: #bd642b;
+  }
+}
+
+@media (max-width: 700px) {
+  .everstory-cta {
+    padding: 3rem 1.25rem;
+  }
+
+  .everstory-cta-content,
+  .everstory-cta-content.everstory-cta-has-media {
+    grid-template-columns: 1fr;
+  }
+
+  .everstory-cta-media {
+    grid-row: 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .everstory-cta-media img {
+    transition: none;
+  }
+}

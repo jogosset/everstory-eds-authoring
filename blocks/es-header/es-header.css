@@ -1,0 +1,123 @@
+main > .section.es-header-container {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #173d3c;
+}
+
+.es-header-container .es-header-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.es-header {
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.es-header p {
+  margin: 0;
+}
+
+main .es-header a {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+}
+
+.es-header-notice {
+  padding: 0.45rem 1rem;
+  background: #163f3f;
+  color: #f5f4ec;
+  text-align: center;
+  font-size: 0.7rem;
+}
+
+.es-header-masthead {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.8fr) minmax(16rem, 1.4fr) minmax(16rem, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+}
+
+.es-header-brand {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 0.6rem;
+  color: #1b4241;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+}
+
+.es-header-brand picture {
+  display: block;
+  width: 2rem;
+  aspect-ratio: 1;
+  grid-row: span 2;
+}
+
+.es-header-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.es-header-search p {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #d5dfdc;
+  border-radius: 2rem;
+  color: #73817f;
+}
+
+.es-header-brand p + p {
+  color: #687876;
+  font-family: Arial, sans-serif;
+  font-size: 0.62rem;
+  line-height: 1.2;
+}
+
+.es-header-utility {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  color: #304c49;
+  white-space: normal;
+}
+
+.es-header-navigation {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.7rem, 2vw, 1.5rem);
+  padding: 0.5rem 1rem;
+  border-top: 1px solid #e1e8e5;
+  color: #244541;
+}
+
+@media (max-width: 760px) {
+  .es-header-masthead {
+    grid-template-columns: 1fr auto;
+  }
+
+  .es-header-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .es-header-utility {
+    gap: 0.5rem;
+    font-size: 0.68rem;
+  }
+
+  .es-header-navigation {
+    justify-content: flex-start;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
