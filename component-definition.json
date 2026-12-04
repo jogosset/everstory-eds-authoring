@@ -1,0 +1,150 @@
+{
+  "groups": [
+    {
+      "id": "blocks",
+      "title": "Blocks",
+      "components": [
+        {
+          "id": "everstory-hero",
+          "title": "Everstory Hero",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-hero\"><div><div><p>Everstory Partners</p><h1>Every story should be an <em>Everstory</em></h1><p>Honoring lives and supporting families through meaningful moments.</p><p><a href=\"#about\">About us</a></p></div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved hero photo\" loading=\"eager\"></picture></div></div><div><div><p>Everstory Partners</p><h1>Care that honors every story</h1><p>Thoughtful support for the families and communities we serve.</p><p><a href=\"#care\">Our approach</a></p></div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved family-care photo\" loading=\"lazy\"></picture></div></div><div><div><p>Everstory Partners</p><h1>Here when families need us</h1><p>Compassionate care, rooted in local communities.</p><p><a href=\"#locations\">Find a location</a></p></div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved community photo\" loading=\"lazy\"></picture></div></div></div>"
+            }
+          },
+          "description": "A full-bleed photo carousel with keyboard-accessible slide controls and replaceable images."
+        },
+        {
+          "id": "everstory-stats",
+          "title": "Everstory Stats",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-stats\"><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with a small approved photo\" loading=\"lazy\"></picture></div><div><p><strong>Cemetery care</strong></p></div><div><p>Meaningful places to remember</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with a small approved photo\" loading=\"lazy\"></picture></div><div><p><strong>Funeral care</strong></p></div><div><p>Guidance through every step</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with a small approved photo\" loading=\"lazy\"></picture></div><div><p><strong>Cremation</strong></p></div><div><p>Dignified, personal choices</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with a small approved photo\" loading=\"lazy\"></picture></div><div><p><strong>Here for you</strong></p></div><div><p>Support when you need us</p></div></div></div></div>"
+            }
+          },
+          "description": "An editable strip of service commitments with optional photo or icon cells."
+        },
+        {
+          "id": "everstory-cards",
+          "title": "Everstory Cards",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-cards\"><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved Everstory photo\" loading=\"lazy\"></picture></div><div><h3>Card title</h3><p>Short descriptive copy.</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved Everstory photo\" loading=\"lazy\"></picture></div><div><h3>Card title</h3><p>Short descriptive copy.</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved Everstory photo\" loading=\"lazy\"></picture></div><div><h3>Card title</h3><p>Short descriptive copy.</p></div></div></div>"
+            }
+          },
+          "description": "A responsive, image-led grid for service, resource, and provider cards. Add one authorable row per card."
+        },
+        {
+          "id": "everstory-feature",
+          "title": "Everstory Feature",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-feature\"><div><div><p>Section label</p><h2>Feature heading</h2><p>Supporting copy goes here.</p><p><a href=\"#contact\">Learn more</a></p></div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved Everstory photo\" loading=\"lazy\"></picture></div></div></div>"
+            }
+          },
+          "description": "An editable two-column editorial feature with optional photo for pre-planning, locations, and brand story content."
+        },
+        {
+          "id": "everstory-testimonials",
+          "title": "Everstory Testimonials",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-testimonials\"><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved portrait or testimonial image\" loading=\"lazy\"></picture></div><div><p>Add an approved family testimonial.</p></div><div><p>Name and relationship</p></div></div><div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved portrait or testimonial image\" loading=\"lazy\"></picture></div><div><p>Add an approved family testimonial.</p></div><div><p>Name and relationship</p></div></div></div>"
+            }
+          },
+          "description": "A photo-supported testimonial carousel with keyboard-accessible slide controls."
+        },
+        {
+          "id": "everstory-cta",
+          "title": "Everstory CTA",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"everstory-cta\"><div><div><h2>We're here when you need us.</h2><p>Supporting contact copy.</p></div><div><picture><img src=\"/media/everstory-photo-placeholder.svg\" alt=\"Replace with an approved Everstory photo\" loading=\"lazy\"></picture></div><div><p><a href=\"#locations\">Find a location</a></p></div></div></div>"
+            }
+          },
+          "description": "An editable contact call to action with supporting copy, optional photo, and link."
+        },
+        {
+          "id": "es_header",
+          "title": "ES Memorial Planning Header",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_header\"><div><p>Honoring lives with care — memorial gifts, flowers, contributions, and planning support for your family.</p></div><div><div><picture><img src=\"/media/es-brand-placeholder.svg\" alt=\"Replace with the approved Memorial Planning logo\"></picture><p>Memorial Planning</p><p>by Everstory Partners</p></div><div><p>Search entire store here...</p></div><div><p>Shopping for Austin Memorial Park</p><p><a href=\"#location\">Change location</a> · <a href=\"#help\">Help</a> · Español</p></div></div><div><a href=\"#popular\">Shop all</a><a href=\"#ways\">Gift cards</a><a href=\"#popular\">Contributions</a><a href=\"#popular\">Digital</a><a href=\"#planning\">Plan ahead</a><a href=\"#popular\">Flowers</a><a href=\"#help\">Resources</a></div></div>"
+            }
+          },
+          "description": "Editable announcement, brand, search prompt, utility links, and category navigation."
+        },
+        {
+          "id": "es_hero",
+          "title": "ES Memorial Planning Hero",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_hero\"><div><div><h1>Thoughtful ways to honor, remember and plan ahead.</h1><p>Send a gift card, make a contribution, or start a memorial plan for your family.</p><p><a href=\"#ways\">Send a gift card</a><a href=\"#popular\">Make a contribution</a><a href=\"#planning\">Plan ahead</a></p></div><div><picture><img src=\"/media/es-candle-placeholder.svg\" alt=\"Replace with an approved memorial candle image\"></picture></div></div></div>"
+            }
+          },
+          "description": "Dark teal hero with editable headline, copy, links, and replaceable image."
+        },
+        {
+          "id": "es_ways",
+          "title": "ES Three Ways to Begin",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_ways\"><div><div><picture><img src=\"/media/es-gift-card-placeholder.svg\" alt=\"Replace with an approved gift card image\" loading=\"lazy\"></picture></div><div><h3>Give</h3><p>Send a branded e-gift card by email — redeemable for memorial goods and services.</p></div></div><div><div><picture><img src=\"/media/es-bench-placeholder.svg\" alt=\"Replace with an approved memorial fund image\" loading=\"lazy\"></picture></div><div><h3>Memorialize</h3><p>Contribute to a memorial fund, bench, garden, or tribute that lasts.</p></div></div><div><div><picture><img src=\"/media/es-plan-placeholder.svg\" alt=\"Replace with an approved planning image\" loading=\"lazy\"></picture></div><div><h3>Plan</h3><p>Build a family memorial plan and save it until you are ready.</p></div></div></div>"
+            }
+          },
+          "description": "Image-led, editable cards introducing three planning paths."
+        },
+        {
+          "id": "es_products",
+          "title": "ES Popular Memorial Gifts",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_products\"><div><div><picture><img src=\"/media/es-gift-card-placeholder.svg\" alt=\"Replace with an approved gift card image\" loading=\"lazy\"></picture></div><div><p>Gift card</p><h3>Remembrance e-Gift Card</h3><p>A thoughtful digital gift, delivered by email now or on a date you choose.</p><p>From $25.00</p><p><a href=\"#gift-card\">Choose</a></p></div></div><div><div><picture><img src=\"/media/es-bench-placeholder.svg\" alt=\"Replace with an approved memorial bench image\" loading=\"lazy\"></picture></div><div><p>Contribution</p><h3>Memorial Bench Fund</h3><p>Help place a quiet place to sit and remember on the grounds.</p><p>From $25.00</p><p><a href=\"#bench-fund\">Choose</a></p></div></div><div><div><picture><img src=\"/media/es-flower-placeholder.svg\" alt=\"Replace with an approved flower arrangement image\" loading=\"lazy\"></picture></div><div><p>Flowers</p><h3>Bloom Right Florals</h3><p>Fresh flowers to honor someone special.</p><p>$67.21</p><p><a href=\"#flowers\">Add to cart</a></p></div></div><div><div><picture><img src=\"/media/es-flower-placeholder.svg\" alt=\"Replace with an approved flower arrangement image\" loading=\"lazy\"></picture></div><div><p>Flowers</p><h3>Jasmine Joy Flowers</h3><p>A graceful arrangement for remembrance.</p><p>$58.64</p><p><a href=\"#jasmine-joy\">Add to cart</a></p></div></div><div><div><picture><img src=\"/media/es-flower-placeholder.svg\" alt=\"Replace with an approved flower arrangement image\" loading=\"lazy\"></picture></div><div><p>Flowers</p><h3>Lotus Leaf Florist</h3><p>Thoughtful flowers for a lasting tribute.</p><p>$76.38</p><p><a href=\"#lotus-leaf\">Add to cart</a></p></div></div><div><div><picture><img src=\"/media/es-flower-placeholder.svg\" alt=\"Replace with an approved flower arrangement image\" loading=\"lazy\"></picture></div><div><p>Flowers</p><h3>Bloom Right Florals — Saddle Spray</h3><p>A floral tribute arranged with care.</p><p>$124.08</p><p><a href=\"#saddle-spray\">Add to cart</a></p></div></div></div>"
+            }
+          },
+          "description": "Six static editable product-style cards with replaceable images and links; not connected to a live catalog."
+        },
+        {
+          "id": "es_planning",
+          "title": "ES Plan and Location",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_planning\"><div><div><h2>Plan at your own pace</h2><p>Save a plan, share it with family, and continue when you are ready. A counselor can join the same experience when you need help.</p><ul><li>Save multiple plans without checking out</li><li>Share a plan link with family</li><li>Pick up later on any device</li></ul><p><a href=\"#planning\">Start a family memorial</a></p></div><div><picture><img src=\"/media/es-location-placeholder.svg\" alt=\"Replace with an approved location image\" loading=\"lazy\"></picture><h3>Austin Memorial Park</h3><p>100 Main St.<br>Austin, TX 78701<br>(200) 555-1000</p><p><strong>Emily Carter</strong><br>Location details · Change location</p></div></div></div>"
+            }
+          },
+          "description": "Two editable panels for planning details and the selected memorial park."
+        },
+        {
+          "id": "es_newsletter",
+          "title": "ES Planning Email Signup",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_newsletter\"><div><div><h2>Get more planning tips by email</h2><p>Practical guidance on gifts, contributions, and planning ahead. Unsubscribe anytime.</p></div><div><picture><img src=\"/media/es-envelope-placeholder.svg\" alt=\"Email\" loading=\"lazy\"></picture><p>you@example.com</p></div><div><p><a href=\"#subscribe\">Subscribe</a></p></div><div><p>Connect this link to your approved email service before collecting subscriptions.</p></div></div></div>"
+            }
+          },
+          "description": "Editable email signup presentation; connect its link to an approved subscription service."
+        },
+        {
+          "id": "es_faq",
+          "title": "ES Planning Questions",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_faq\"><div><div><p>Why do I need a memorial plan?</p></div><div><p>A plan can help your family remember preferences and consider next steps at their own pace.</p></div></div><div><div><p>Can I prepare it for someone else?</p></div><div><p>Yes. You can prepare a plan together and share it with family.</p></div></div><div><div><p>Can I send a gift card by email?</p></div><div><p>Gift card delivery options and details can be edited here.</p></div></div><div><div><p>Are contributions tax-aware?</p></div><div><p>Update this answer with approved contribution and tax information.</p></div></div></div>"
+            }
+          },
+          "description": "Editable FAQ rows rendered as independently expandable questions."
+        },
+        {
+          "id": "es_footer",
+          "title": "ES Memorial Planning Footer",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div class=\"es_footer\"><div><div><picture><img src=\"/media/es-brand-placeholder.svg\" alt=\"Replace with the approved Memorial Planning logo\" loading=\"lazy\"></picture><h3>Memorial Planning</h3><p>Thoughtful ways to honor, remember and plan ahead.</p></div><div><h3>Your location</h3><p>Austin Memorial Park<br>Funeral home + cemetery<br>100 Main St.<br>Austin, TX 78701<br>(200) 555-1000</p><a href=\"#location\">Change location</a></div><div><h3>Help</h3><a href=\"#help\">Talk to a counselor</a><a href=\"#gift-card\">Check a gift card balance</a><a href=\"#orders\">Order status and account</a><a href=\"#privacy\">Privacy and consent choices</a></div><div><h3>Trust</h3><p>Card data handled by a PCI-validated payment provider.</p><p>Built to WCAG 2.1 AA.</p><p>US-only data residency.</p></div></div><div><p>Memorial Park LLC</p></div></div>"
+            }
+          },
+          "description": "Editable brand, location, help, and trust columns with replaceable logo and footer text."
+        }
+      ]
+    }
+  ]
+}

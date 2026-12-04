@@ -1,0 +1,103 @@
+main > .section.es-ways-container {
+  margin: 0;
+  padding: 1.5rem 0 0.8rem;
+  background: #f4f7f6;
+}
+
+.es-ways-container .es-ways-wrapper {
+  max-width: 62rem;
+}
+
+.es-ways-container h2 {
+  margin: 0 0 0.8rem;
+  color: #1c3937;
+  font: 500 1.8rem/1.2 Georgia, serif;
+}
+
+.es-ways > ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.es-ways-card {
+  overflow: hidden;
+  border: 1px solid #d9e3df;
+  border-radius: 0.65rem;
+  background: #fff;
+  transition: box-shadow 180ms ease-out, transform 180ms ease-out;
+}
+
+.es-ways-image {
+  display: grid;
+  min-height: 5.5rem;
+  place-items: center;
+  padding: 0.5rem 0 0;
+}
+
+.es-ways-image picture {
+  display: block;
+  width: 55%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #e2f0ed;
+}
+
+.es-ways-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease-out;
+}
+
+.es-ways-copy {
+  padding: 0.8rem 1rem 1rem;
+}
+
+.es-ways-copy h3 {
+  margin: 0 0 0.35rem;
+  color: #173f3f;
+  font: 500 1.2rem/1.2 Georgia, serif;
+}
+
+.es-ways-copy p {
+  margin: 0;
+  color: #526561;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+main .es-ways .es-ways-copy a {
+  color: #173f3f;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .es-ways-card:where(:hover, :focus-within) {
+    box-shadow: 0 0.7rem 1.6rem rgb(25 54 51 / 12%);
+    transform: translateY(-0.15rem);
+  }
+
+  .es-ways-card:where(:hover, :focus-within) img {
+    transform: scale(1.035);
+  }
+}
+
+@media (max-width: 620px) {
+  .es-ways > ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .es-ways-card,
+  .es-ways-image img {
+    transition: none;
+  }
+}

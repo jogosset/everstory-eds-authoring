@@ -1,0 +1,72 @@
+main > .section.es-faq-container {
+  margin: 0;
+  padding: 1rem 0 2rem;
+  background: #f4f7f6;
+}
+
+.es-faq-container .es-faq-wrapper {
+  max-width: 62rem;
+}
+
+.es-faq-container > .es-faq-wrapper > h2 {
+  margin: 0 0 0.8rem;
+  color: #1c3937;
+  font: 500 1.8rem/1.2 Georgia, serif;
+}
+
+.es-faq-list {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.es-faq-item {
+  overflow: hidden;
+  border: 1px solid #d9e3df;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.es-faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  color: #243f3d;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  list-style: none;
+}
+
+.es-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.es-faq-item summary::after {
+  color: #173f3f;
+  content: '+';
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.es-faq-item[open] summary::after {
+  content: '\2212';
+}
+
+.es-faq-item summary:focus-visible {
+  outline: 2px solid #d59b27;
+  outline-offset: -2px;
+}
+
+.es-faq-answer {
+  padding: 0 1rem 1rem;
+  color: #526561;
+  font-size: 0.73rem;
+  line-height: 1.6;
+}
+
+.es-faq-answer p {
+  margin: 0;
+}
