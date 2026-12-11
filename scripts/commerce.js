@@ -964,8 +964,31 @@ function autolinkModals(element) {
 
     if (origin && origin.href && origin.href.includes('/modals/')) {
       e.preventDefault();
-      const { openModal } = await import(`${window.hlx.codeBasePath}/blocks/modal/modal.js`);
-      openModal(origin.href);
+      // Demo Builder: modal.js has no openModal. It exports createModal, which takes the
+      // dialog's content, so load the linked page first. A page that cannot be shown this way
+      // (missing, another store's, another site's) opens as a page.
+      if (origin.dataset.modalOpening) return;
+      origin.dataset.modalOpening = 'true';
+      try {
+        const url = new URL(origin.href);
+        const root = getRootPath().replace(/\/$/, '');
+        if (url.origin !== window.location.origin || !url.pathname.startsWith(`${root}/`)) {
+          throw new Error('not a page of this store');
+        }
+        const [{ default: createModal }, { loadFragment }] = await Promise.all([
+          import(`${window.hlx.codeBasePath}/blocks/modal/modal.js`),
+          import(`${window.hlx.codeBasePath}/blocks/fragment/fragment.js`),
+        ]);
+        const content = await loadFragment(url.pathname.slice(root.length));
+        if (!content) throw new Error('page not found');
+        const modal = await createModal([...content.childNodes]);
+        modal.showModal();
+      } catch (error) {
+        console.warn(`Could not open ${origin.href} as a pop-up:`, error);
+        window.location.assign(origin.href);
+      } finally {
+        delete origin.dataset.modalOpening;
+      }
     }
   });
 }
